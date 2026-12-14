@@ -1,0 +1,25 @@
+Avelin Edge — host simulation build (same source, qcc for QNX SDP 8.0)
+[avelin] sampling 100 Hz for 8 s, ring=256, z-threshold=3.5
+[avelin] thread sampler  SCHED_FIFO prio=30 -> not permitted on this host (normal on unprivileged Linux; granted on QNX)
+[avelin] thread fusion   SCHED_FIFO prio=20 -> not permitted on this host (normal on unprivileged Linux; granted on QNX)
+[avelin] seq=0 fused accel=9.810 gyro=0.00 temp=36.50 anomalies=0
+[avelin] seq=100 fused accel=9.864 gyro=11.53 temp=36.52 anomalies=0
+[avelin] seq=200 fused accel=9.727 gyro=0.69 temp=36.54 anomalies=0
+[ALERT] seq=300 t=3.00s accel=15.81 (z=66.7) gyro=-12.0 (z=0.6) temp=36.6 (z=1.1)
+[avelin] seq=300 fused accel=10.764 gyro=-12.26 temp=36.56 anomalies=1
+[avelin] seq=400 fused accel=9.727 gyro=-1.42 temp=36.58 anomalies=1
+[avelin] seq=500 fused accel=9.864 gyro=11.53 temp=36.60 anomalies=1
+[ALERT] seq=520 t=5.20s accel=9.60 (z=0.9) gyro=55.9 (z=81.8) temp=36.6 (z=1.1)
+[ALERT] seq=545 t=5.45s accel=9.46 (z=0.4) gyro=9.8 (z=7.9) temp=36.6 (z=1.1)
+[avelin] seq=600 fused accel=9.727 gyro=0.70 temp=36.62 anomalies=3
+[ALERT] seq=650 t=6.50s accel=10.21 (z=0.0) gyro=-8.5 (z=1.5) temp=44.6 (z=6509.0)
+[avelin] seq=700 fused accel=9.864 gyro=-12.26 temp=36.64 anomalies=4
+
+=== Avelin Edge run summary ===
+produced        : 800 samples
+consumed        : 800 samples
+dropped (ring)  : 0
+anomalies caught: 4
+deadline misses : 0
+max jitter      : 2.259 ms (period 10 ms)
+result          : PASS — faults detected, no samples lost
